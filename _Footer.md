@@ -1,0 +1,1 @@
+[Início](https://github.com/afernandes/TramaSql/wiki) · [Versões e testes](https://github.com/afernandes/TramaSql/wiki/Contribui%C3%A7%C3%A3o-e-testes) · [Código no GitHub](https://github.com/afernandes/TramaSql/) · [NuGet](https://www.nuget.org/packages/TramaSql) · [Reportar um problema](https://github.com/afernandes/TramaSql/issues)
